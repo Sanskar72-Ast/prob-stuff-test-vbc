@@ -3,69 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Probability Viva · Class 12</title>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<title>Probability Viva · Class XII</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f0e4;--ink:#161412;--mute:#9a8f7a;--line:#d9ccb4;--card:#fffaf0;--acc:#8ef050;--accink:#161412;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171612;--ink:#f3ecdd;--mute:#8d846f;--line:#38342a;--card:#1f1d17}}
-:root[data-theme="dark"]{--bg:#171612;--ink:#f3ecdd;--mute:#8d846f;--line:#38342a;--card:#1f1d17}
+:root{--bg:#0a0a0b;--ink:#f4f4f1;--mute:#85857f;--line:#242427;--card:#111113;--acc:#8ef050;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,"Times New Roman",serif;font-size:19px;line-height:1.5}
-.wrap{max-width:760px;margin:0 auto;padding:56px 22px 170px}
-.mono{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
-h1{font-weight:400;font-size:clamp(40px,8vw,68px);line-height:1.05;margin:18px 0 14px}
-h1 i{color:var(--mute)}
-.lede{color:var(--mute);font-size:21px;max-width:560px}
-.who{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 10px}
-.who input{flex:1 1 200px;font:inherit;font-size:18px;padding:13px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);outline:none}
-.who input:focus{border-color:var(--ink)}
-h2{font-weight:400;font-size:30px;margin:68px 0 6px;display:flex;gap:14px;align-items:baseline;border-top:1px solid var(--line);padding-top:22px}
-h2 span{color:var(--mute)}
-.q{padding:22px 0 8px;break-inside:avoid;page-break-inside:avoid}
-.q p{margin:6px 0 12px;font-size:22px;line-height:1.4}
-textarea{width:100%;min-height:74px;resize:none;overflow:hidden;font:inherit;font-size:18px;line-height:1.5;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;outline:none}
-textarea:focus{border-color:var(--ink)}
-textarea::placeholder{color:var(--mute);font-style:italic}
-.end{margin-top:70px;padding:34px;border-radius:28px;background:var(--acc);color:var(--accink)}
-.end h3{font-weight:500;font-size:32px;margin:0 0 8px}
-.end p{margin:0 0 22px;max-width:520px}
-.btn{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;border:0;cursor:pointer;background:#161412;color:#f7f0e4;padding:16px 28px;border-radius:999px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6}
+.wrap{max-width:780px;margin:0 auto;padding:60px 22px 180px}
+.pill{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;border-radius:999px}
+h1{font-weight:800;font-size:clamp(40px,8.5vw,76px);line-height:1;letter-spacing:-.035em;margin:26px 0 18px}
+h1 em{font-style:normal;color:var(--acc)}
+.lede{color:var(--mute);max-width:560px;margin:0}
+.who{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0 6px}
+.who input{flex:1 1 200px;font:inherit;font-size:16px;padding:14px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);outline:none}
+.who input:focus,textarea:focus{border-color:var(--acc)}
+h2{font-weight:800;font-size:28px;letter-spacing:-.02em;margin:76px 0 4px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+h2 span{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.q{padding:24px 0 6px;break-inside:avoid;page-break-inside:avoid}
+.n{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--acc)}
+.n i{font-style:normal;color:var(--mute)}
+.q p{margin:8px 0 14px;font-size:19px;font-weight:500;line-height:1.5}
+textarea{width:100%;min-height:76px;resize:none;overflow:hidden;font:inherit;font-size:16px;line-height:1.55;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;outline:none;transition:border-color .15s}
+textarea::placeholder{color:#55554f}
+.end{margin-top:80px;padding:38px;border-radius:28px;background:var(--acc);color:#0a0a0b}
+.end h3{font-weight:800;font-size:34px;letter-spacing:-.03em;margin:0 0 8px}
+.end p{margin:0 0 24px;max-width:520px;font-weight:500}
+.btn{font:700 13px "Manrope",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer;background:#0a0a0b;color:#f4f4f1;padding:16px 28px;border-radius:999px}
 .btn:hover{opacity:.85}
-.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;width:min(94vw,720px);background:var(--ink);color:var(--bg);border-radius:26px;padding:10px 12px}
-.sym{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;width:min(94vw,720px);background:rgba(24,24,27,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #2e2e32;border-radius:26px;padding:10px 12px}
+.sym{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 .sym::-webkit-scrollbar{display:none}
-.sym button{flex:0 0 auto;min-width:40px;height:38px;border-radius:999px;border:0;background:rgba(127,127,127,.28);color:var(--bg);font:500 18px "Newsreader",Georgia,serif;cursor:pointer;padding:0 12px}
-.sym button:hover{background:var(--acc);color:#161412}
-.prog{display:flex;align-items:center;gap:10px;margin-top:8px;padding:0 6px}
-.bar{flex:1;height:4px;border-radius:4px;background:rgba(127,127,127,.35);overflow:hidden}
+.sym button{flex:0 0 auto;min-width:40px;height:38px;border-radius:999px;border:0;background:#2a2a2e;color:var(--ink);font:500 17px "Manrope",system-ui,sans-serif;cursor:pointer;padding:0 12px}
+.sym button:hover{background:var(--acc);color:#0a0a0b}
+.prog{display:flex;align-items:center;gap:10px;margin-top:9px;padding:0 6px}
+.bar{flex:1;height:3px;border-radius:3px;background:#2e2e32;overflow:hidden}
 .bar b{display:block;height:100%;width:0;background:var(--acc);transition:width .25s}
-.cnt{font-family:"Space Grotesk",system-ui,sans-serif;font-size:12px;letter-spacing:.06em}
-.pdate{display:none}
+.cnt{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--mute)}
 @media print{
- :root{--bg:#fff;--ink:#000;--mute:#555;--line:#bbb;--card:#fff}
- body{font-size:13pt}
- .dock,.end,.who .hint{display:none}
+ :root{--bg:#fff;--ink:#000;--mute:#555;--line:#bbb;--card:#fff;--acc:#000}
+ body{font-size:12pt}
+ .dock,.end,.pill{display:none}
  .wrap{padding:0}
  textarea{border:0;border-bottom:1px solid #999;border-radius:0;padding:4px 0;background:none;min-height:0}
  textarea::placeholder{color:transparent}
  .who input{border:0;border-bottom:1px solid #999;border-radius:0;padding:4px 0;background:none}
  h2{margin-top:30px;break-after:avoid}
- .pdate{display:block}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
- <div class="mono" style="color:var(--mute)">Class XII · Probability · Oral &amp; written viva</div>
- <h1>Fifty questions, <i>one honest sitting.</i></h1>
- <p class="lede">Answer each question in your own words. Show your working where there is any. Wrong but reasoned beats right but guessed.</p>
- <div class="who"><input id="name" placeholder="Your name"><input id="date" placeholder="Date"></div>
+ <span class="pill">Class XII · Probability · Viva voce</span>
+ <h1>Fifty questions. <em>One sitting.</em></h1>
+ <p class="lede">Answer each question in your own words. Show the working wherever a calculation is involved. Reasoning is credited alongside the final result.</p>
+ <div class="who"><input id="name" placeholder="Name of candidate"><input id="date" placeholder="Date"></div>
  <div id="qs"></div>
  <div class="end">
-  <h3>All done?</h3>
-  <p>Download the answer sheet and open it. The print dialog pops up by itself, so choose “Save as PDF” or a printer. Questions and answers sit together, ready to be marked.</p>
-  <button class="btn" id="print" style="margin:0 8px 8px 0">Download answer sheet</button><button class="btn" id="print2" style="background:transparent;color:#161412;border:2px solid #161412;margin-bottom:8px">Try printing here</button>
+  <h3>End of paper.</h3>
+  <p>Download the answer sheet and open it. The print dialog appears on its own, so choose “Save as PDF” or a printer. Questions and answers sit together, ready for evaluation.</p>
+  <button class="btn" id="print" style="margin:0 8px 8px 0">Download answer sheet</button><button class="btn" id="print2" style="background:transparent;color:#0a0a0b;border:2px solid #0a0a0b;margin-bottom:8px">Try printing here</button>
  </div>
 </div>
 <div class="dock">
@@ -75,61 +72,61 @@ textarea::placeholder{color:var(--mute);font-style:italic}
 <script>
 const S=[
 ["I","Concepts",[
-"In your own words, what does “the probability of A given B” mean?",
-"Is P(A|B) always equal to P(B|A)? Give an everyday example that shows why or why not.",
-"What is the difference between two events being mutually exclusive and being independent?",
-"Can two events that each have nonzero probability be both mutually exclusive and independent? Explain.",
-"If A and B are independent, are A and the complement of B also independent? Why?",
-"If P(A|B) = 1, what does that tell you about A and B?",
-"State the multiplication rule for P(A ∩ B) using conditional probability.",
-"When you condition on an event B, what happens to the sample space?",
-"If P(A|B) = P(A), what can you conclude?",
-"Why can P(A|B) never exceed 1, and when is it exactly 0?"]],
-["II","Quick calculations",[
-"P(A) = 0.5 and P(B) = 0.4, and the events are independent. Find P(A ∩ B).",
-"P(A ∩ B) = 0.2 and P(B) = 0.5. Find P(A|B).",
-"P(A) = 0.6, P(B) = 0.3 and P(A ∩ B) = 0.2. Find both P(A|B) and P(B|A).",
-"P(A) = 0.3 and P(B) = 0.6, and the events are independent. Find P(A ∪ B).",
-"A fair coin lands heads five times in a row. What is the probability that the next toss is heads? What is the common mistake here called?",
-"Two dice are rolled and the sum is 7. What is the probability that one of them shows a 3?",
-"Two dice are rolled and the sum is 8. What is the probability that both numbers are even?",
-"A bag holds 3 red and 2 black balls. Two are drawn without replacement. What is the probability both are red?",
-"Same bag, but each ball is replaced before the next draw. What is the probability both are red? Why does it differ from the previous answer?",
-"One card is drawn from a standard deck and you are told it is a face card. What is the probability it is a king?",
-"A die is rolled and the result is even. What is the probability it is greater than 2?",
-"Two cards are drawn without replacement from a standard deck. What is the probability both are aces?"]],
-["III","Traps",[
-"A family has two children and at least one is a boy. What is the probability both are boys?",
-"A family has two children and the elder is a boy. What is the probability both are boys? Why does this differ from the previous question?",
-"Two coins are tossed and at least one shows heads. What is the probability both show heads?",
-"P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/6. Are A and B independent? Show how you know.",
-"P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/4. Are A and B independent? Show how you know.",
-"A friend says, “I have tossed four heads in a row, so tails is due.” What would you tell him?",
-"Two dice are rolled. Let A be “the sum is 7” and B be “the first die shows 3”. Are A and B independent?",
-"Can P(A|B) be larger than P(A)? What does that say about how B affects A?"]],
-["IV","Total probability and Bayes",[
-"Explain the theorem of total probability in plain words.",
-"What conditions must the events E₁, E₂, …, Eₙ satisfy for the theorem to apply?",
-"Bag I has 3 red and 2 black balls. Bag II has 2 red and 4 black. A bag is chosen at random and a ball is drawn. What is the probability it is red?",
-"In the same setup the ball drawn is red. What is the probability it came from Bag I?",
-"Explain Bayes’ theorem in words, without using the formula.",
-"In Bayes’ theorem, what is the denominator really measuring?",
-"A disease affects 1 person in 100. A test is correct 99% of the time, both for sick and healthy people. You test positive. What is the chance you have the disease?",
-"Why does almost everyone’s gut feeling say 99% for the previous question?",
-"Machine A makes 60% of a factory’s items and 2% of them are defective. Machine B makes 40% and 5% of them are defective. An item is picked at random and found defective. What is the probability it came from Machine A?",
-"If the disease in the earlier question affected 1 person in 10 instead, would the answer go up or down? Why?"]],
+"Define the conditional probability of an event A given that an event B has occurred.",
+"State, with a suitable example, whether P(A|B) is necessarily equal to P(B|A).",
+"Distinguish between mutually exclusive events and independent events.",
+"Prove or disprove: two mutually exclusive events, each of nonzero probability, cannot be independent.",
+"If A and B are independent events, show that A and the complement of B are also independent.",
+"What may be inferred about the events A and B if P(A|B) = 1?",
+"State the multiplication theorem of probability for two events A and B.",
+"Explain how the sample space is reduced when the event B is known to have occurred.",
+"If P(A|B) = P(A), what conclusion follows regarding A and B?",
+"State the range of values that P(A|B) can assume, and the condition under which it equals zero."]],
+["II","Calculations",[
+"If A and B are independent events with P(A) = 0.5 and P(B) = 0.4, determine P(A ∩ B).",
+"Given that P(A ∩ B) = 0.2 and P(B) = 0.5, evaluate P(A|B).",
+"If P(A) = 0.6, P(B) = 0.3 and P(A ∩ B) = 0.2, evaluate P(A|B) and P(B|A).",
+"If A and B are independent events with P(A) = 0.3 and P(B) = 0.6, determine P(A ∪ B).",
+"A fair coin has shown heads on five consecutive tosses. Determine the probability of heads on the sixth toss, and name the fallacy involved in supposing otherwise.",
+"Two dice are thrown. Given that the sum of the numbers obtained is 7, find the probability that at least one die shows 3.",
+"Two dice are thrown. Given that the sum of the numbers obtained is 8, find the probability that both numbers are even.",
+"A bag contains 3 red and 2 black balls. Two balls are drawn in succession without replacement. Find the probability that both are red.",
+"For the same bag, two balls are drawn with replacement. Find the probability that both are red, and account for the difference from the preceding result.",
+"A card is drawn from a well-shuffled pack of 52 cards and is known to be a face card. Find the probability that it is a king.",
+"A die is thrown and the number obtained is even. Find the probability that the number exceeds 2.",
+"Two cards are drawn successively without replacement from a well-shuffled pack of 52 cards. Find the probability that both are aces."]],
+["III","Reasoning",[
+"A family has two children. Given that at least one of them is a boy, find the probability that both are boys.",
+"A family has two children. Given that the elder child is a boy, find the probability that both are boys. Explain why this differs from the preceding result.",
+"Two fair coins are tossed. Given that at least one head appears, find the probability that both coins show heads.",
+"If P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/6, determine whether A and B are independent.",
+"If P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/4, determine whether A and B are independent.",
+"It is argued that after four consecutive heads a tail is “due”. Examine the validity of this argument.",
+"Two dice are thrown. Let A denote the event that the sum is 7 and B the event that the first die shows 3. Determine whether A and B are independent.",
+"Can P(A|B) exceed P(A)? Interpret such a result in terms of the effect of B on A."]],
+["IV","Total probability and Bayes’ theorem",[
+"State the theorem of total probability.",
+"State the conditions that events E₁, E₂, …, Eₙ must satisfy in order to form a partition of the sample space.",
+"Bag I contains 3 red and 2 black balls, and Bag II contains 2 red and 4 black balls. A bag is selected at random and a ball is drawn from it. Find the probability that the ball is red.",
+"In the situation above, the ball drawn is found to be red. Find the probability that it was drawn from Bag I.",
+"State Bayes’ theorem and explain the meaning of each term appearing in it.",
+"In Bayes’ theorem, identify the quantity in the denominator and explain how it is obtained.",
+"One person in every hundred suffers from a certain disease. A test detects the disease correctly in 99% of those who have it and returns a correct negative for 99% of those who do not. A person tests positive. Find the probability that the person has the disease.",
+"Account for the discrepancy between the result obtained above and the commonly expected value of 99%.",
+"Machine A produces 60% of the items in a factory, of which 2% are defective. Machine B produces the remaining 40%, of which 5% are defective. An item chosen at random is found to be defective. Find the probability that it was produced by Machine A.",
+"If the incidence of the disease in the earlier question were one in ten instead of one in a hundred, state with reasons whether the required probability would increase or decrease."]],
 ["V","Random variables",[
-"What is a random variable? Why is the name a little misleading?",
-"Two fair coins are tossed and X is the number of heads. Write the probability distribution of X.",
-"Find E(X) for the distribution you just wrote.",
-"What is the expected value of a single roll of a fair die? Can an expected value be a number you can never actually roll?",
-"What two conditions must any probability distribution satisfy?",
-"In a game you win ₹10 with probability 1/5 and lose ₹2 otherwise. What are your expected winnings per game?"]],
+"Define a random variable.",
+"Two fair coins are tossed. If X denotes the number of heads obtained, write down the probability distribution of X.",
+"Hence determine the expected value E(X).",
+"Find the expected value of the number obtained on a single throw of a fair die, and comment on whether the mean must be a possible value of the variable.",
+"State the two conditions that the probabilities in any probability distribution must satisfy.",
+"In a game, a player wins ₹10 with probability 1/5 and loses ₹2 with probability 4/5. Find the expected gain of the player."]],
 ["VI","Binomial distribution",[
-"What conditions must hold for a situation to be called binomial?",
-"A fair coin is tossed 4 times. What is the probability of exactly 2 heads?",
-"A fair die is rolled 3 times. What is the probability of getting exactly one six?",
-"Why does drawing cards from a deck without replacement not give a binomial distribution?"]]
+"State the conditions under which a random experiment may be modelled by a binomial distribution.",
+"A fair coin is tossed four times. Find the probability of obtaining exactly two heads.",
+"A fair die is thrown three times. Find the probability of obtaining exactly one six.",
+"Explain why successive draws of cards without replacement do not constitute Bernoulli trials."]]
 ];
 const SYM=["P(",")","|","∩","∪","′","∅","½","⅓","¼","⅙","×","÷","=","≠","≤","≥","−","Σ","√","²","³","ₙ","C"];
 const KEY="viva-answers-v1";
@@ -137,11 +134,11 @@ let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 const root=document.getElementById("qs");let n=0,last=null;
 const grow=t=>{t.style.height="auto";t.style.height=t.scrollHeight+2+"px"};
 S.forEach(([num,title,list])=>{
- const h=document.createElement("h2");h.innerHTML=`<span class="mono">Part ${num}</span>${title}`;root.appendChild(h);
+ const h=document.createElement("h2");h.innerHTML=`<span>Part ${num}</span>`;h.appendChild(document.createTextNode(title));root.appendChild(h);
  list.forEach(q=>{
   n++;const id="q"+n;
   const d=document.createElement("div");d.className="q";
-  d.innerHTML=`<div class="mono" style="color:var(--mute)">${String(n).padStart(2,"0")} / 50</div><p></p><textarea id="${id}" placeholder="Write your answer here…"></textarea>`;
+  d.innerHTML=`<div class="n">${String(n).padStart(2,"0")} <i>/ 50</i></div><p></p><textarea id="${id}" placeholder="Type your answer here…"></textarea>`;
   d.querySelector("p").textContent=q;
   const t=d.querySelector("textarea");
   if(saved[id])t.value=saved[id];
@@ -175,7 +172,7 @@ const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 function sheet(){
  let h="",i=0;
  S.forEach(([num,title,list])=>{h+=`<h2>Part ${num}: ${esc(title)}</h2>`;list.forEach(q=>{i++;const a=(document.getElementById("q"+i).value||"").trim();h+=`<div class="q"><div class="n">${i}.</div><p>${esc(q)}</p><div class="a">${a?esc(a):"<i>No answer given</i>"}</div></div>`})});
- return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Probability Viva: ${esc(nm.value)}</title><style>body{font:14pt/1.5 Georgia,serif;max-width:720px;margin:30px auto;padding:0 20px;color:#000}h1{font-weight:400}h2{font-weight:400;border-top:1px solid #999;padding-top:14px;margin-top:34px;font-size:18pt}.q{break-inside:avoid;margin:14px 0}.n{font:12px sans-serif;color:#666}.q p{margin:2px 0 6px}.a{white-space:pre-wrap;border-bottom:1px solid #999;padding:4px 0 8px;min-height:30px}@media print{body{margin:0;max-width:none}}</style></head><body><h1>Probability Viva · Class XII</h1><p>Name: ${esc(nm.value)||"________"} &nbsp; Date: ${esc(dt.value)||"________"}</p>${h}<script>window.onload=function(){setTimeout(function(){window.print()},400)}<\/script></body></html>`;
+ return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Probability Viva: ${esc(nm.value)}</title><style>body{font:12pt/1.55 Helvetica,Arial,sans-serif;max-width:720px;margin:30px auto;padding:0 20px;color:#000}h1{font-weight:800;letter-spacing:-.02em}h2{font-weight:700;border-top:1px solid #999;padding-top:14px;margin-top:34px;font-size:15pt}.q{break-inside:avoid;margin:14px 0}.n{font-size:11px;font-weight:700;color:#666}.q p{margin:2px 0 6px;font-weight:600}.a{white-space:pre-wrap;border-bottom:1px solid #999;padding:4px 0 8px;min-height:30px}@media print{body{margin:0;max-width:none}}</style></head><body><h1>Probability Viva · Class XII</h1><p>Name: ${esc(nm.value)||"________"} &nbsp; Date: ${esc(dt.value)||"________"}</p>${h}<script>window.onload=function(){setTimeout(function(){window.print()},400)}<\/script></body></html>`;
 }
 async function dl(){
  let d=null;try{d=await window.claude.use("downloads")}catch(e){}
