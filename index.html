@@ -6,7 +6,7 @@
 <title>Probability Viva · Class XII</title>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0b;--ink:#f4f4f1;--mute:#85857f;--line:#242427;--card:#111113;--acc:#8ef050;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+:root{--bg:#0a0a0b;--ink:#f4f4f1;--mute:#85857f;--line:#242427;--card:#111113;--acc:#ff6fae;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6}
@@ -61,7 +61,7 @@ textarea::placeholder{color:#55554f}
  <div id="qs"></div>
  <div class="end">
   <h3>End of paper.</h3>
-  <p>Download the answer sheet and open it. The print dialog appears on its own, so choose “Save as PDF” or a printer. Questions and answers sit together, ready for evaluation.</p>
+  <p>Open the print dialog and choose “Save as PDF” or a printer. Questions and answers sit together, ready for evaluation. Questions and answers sit together, ready for evaluation.</p>
   <button class="btn" id="print" style="margin:0 8px 8px 0">Download answer sheet</button><button class="btn" id="print2" style="background:transparent;color:#0a0a0b;border:2px solid #0a0a0b;margin-bottom:8px">Try printing here</button>
  </div>
 </div>
@@ -71,68 +71,67 @@ textarea::placeholder{color:#55554f}
 </div>
 <script>
 const S=[
-["I","Concepts",[
-"Define the conditional probability of an event A given that an event B has occurred.",
-"State, with a suitable example, whether P(A|B) is necessarily equal to P(B|A).",
-"Distinguish between mutually exclusive events and independent events.",
-"Prove or disprove: two mutually exclusive events, each of nonzero probability, cannot be independent.",
-"If A and B are independent events, show that A and the complement of B are also independent.",
-"What may be inferred about the events A and B if P(A|B) = 1?",
-"State the multiplication theorem of probability for two events A and B.",
-"Explain how the sample space is reduced when the event B is known to have occurred.",
-"If P(A|B) = P(A), what conclusion follows regarding A and B?",
-"State the range of values that P(A|B) can assume, and the condition under which it equals zero."]],
-["II","Calculations",[
-"If A and B are independent events with P(A) = 0.5 and P(B) = 0.4, determine P(A ∩ B).",
-"Given that P(A ∩ B) = 0.2 and P(B) = 0.5, evaluate P(A|B).",
-"If P(A) = 0.6, P(B) = 0.3 and P(A ∩ B) = 0.2, evaluate P(A|B) and P(B|A).",
-"If A and B are independent events with P(A) = 0.3 and P(B) = 0.6, determine P(A ∪ B).",
-"A fair coin has shown heads on five consecutive tosses. Determine the probability of heads on the sixth toss, and name the fallacy involved in supposing otherwise.",
-"Two dice are thrown. Given that the sum of the numbers obtained is 7, find the probability that at least one die shows 3.",
-"Two dice are thrown. Given that the sum of the numbers obtained is 8, find the probability that both numbers are even.",
-"A bag contains 3 red and 2 black balls. Two balls are drawn in succession without replacement. Find the probability that both are red.",
-"For the same bag, two balls are drawn with replacement. Find the probability that both are red, and account for the difference from the preceding result.",
-"A card is drawn from a well-shuffled pack of 52 cards and is known to be a face card. Find the probability that it is a king.",
-"A die is thrown and the number obtained is even. Find the probability that the number exceeds 2.",
-"Two cards are drawn successively without replacement from a well-shuffled pack of 52 cards. Find the probability that both are aces."]],
-["III","Reasoning",[
-"A family has two children. Given that at least one of them is a boy, find the probability that both are boys.",
-"A family has two children. Given that the elder child is a boy, find the probability that both are boys. Explain why this differs from the preceding result.",
-"Two fair coins are tossed. Given that at least one head appears, find the probability that both coins show heads.",
-"If P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/6, determine whether A and B are independent.",
-"If P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/4, determine whether A and B are independent.",
-"It is argued that after four consecutive heads a tail is “due”. Examine the validity of this argument.",
-"Two dice are thrown. Let A denote the event that the sum is 7 and B the event that the first die shows 3. Determine whether A and B are independent.",
-"Can P(A|B) exceed P(A)? Interpret such a result in terms of the effect of B on A."]],
+["I","Core concepts and interpretation",[
+"Define conditional probability. Write the formula for P(A|B), stating the condition under which it is defined.",
+"Two events A and B are mutually exclusive, and both have non-zero probabilities. Can they be independent? Give a reason.",
+"A student says, “If P(A|B) = P(A), then A and B must be mutually exclusive.” Is the student correct? Explain.",
+"A and B are independent events. If P(A) = 0.4 and P(B) = 0.7, find P(A ∩ B).",
+"Explain the difference between independent events and mutually exclusive events, using one simple example of each.",
+"A die is thrown once. Let A be the event of getting an even number and B the event of getting a number greater than 3. Are A and B independent? Show your working.",
+"A student argues that if P(A|B) is greater than P(A), then B makes A more likely. Is this interpretation valid? Explain briefly.",
+"State the multiplication theorem of probability and write its form for independent events."]],
+["II","Conditional probability in everyday situations",[
+"A speaks the truth in 60% of cases, while B speaks the truth in 90% of cases. Find the probability that they contradict each other while stating the same fact. Given that they contradict each other, find the probability that B is speaking the truth. Assume their statements are independent.",
+"A card is drawn from a well-shuffled pack of 52 cards. If it is known to be a face card, find the probability that it is a king.",
+"A family has two children. Assuming boys and girls are equally likely, find the probability that both are boys if at least one child is a boy.",
+"A family has two children. If the elder child is known to be a girl, find the probability that both children are girls. Why is this different from the previous type of question?",
+"A die is thrown once. If the number obtained is even, find the probability that it is greater than 3. Show the reduced sample space.",
+"A bag contains 5 red and 4 blue balls. One ball is drawn and is found to be red. A second ball is then drawn without replacement. Find the probability that the second ball is also red.",
+"In a class, 40% of students play cricket and 30% play football. If 15% play both, find the probability that a randomly selected student plays football, given that the student plays cricket.",
+"Two dice are thrown. Given that their sum is 9, find the probability that at least one die shows 6.",
+"A number is selected at random from 1 to 30. Given that it is divisible by 3, find the probability that it is also divisible by 2."]],
+["III","Multiplication theorem and independence",[
+"A and B are independent events with P(A) = 0.5 and P(B) = 0.4. Find P(A ∩ B) and P(A ∪ B).",
+"If P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/6, examine whether A and B are independent.",
+"A machine works correctly on any given day with probability 0.8, independently of other days. Find the probability that it works correctly on two consecutive days.",
+"A bag contains 4 white and 3 black balls. Two balls are drawn successively without replacement. Find the probability that both are white.",
+"For the same bag, the first ball is replaced before the second draw. Find the probability that both balls are white. Explain why the answer changes.",
+"A and B are independent events. If P(A) = 0.6 and P(A ∪ B) = 0.8, find P(B).",
+"A student claims that two events are independent because they can occur together. Is this sufficient? State the actual test for independence.",
+"A shooter hits a target with probability 3/4 on each independent attempt. Find the probability that the shooter hits the target on the first two attempts and misses on the third.",
+"If A and B are independent, prove using the multiplication theorem that A and B′ are also independent."]],
 ["IV","Total probability and Bayes’ theorem",[
-"State the theorem of total probability.",
-"State the conditions that events E₁, E₂, …, Eₙ must satisfy in order to form a partition of the sample space.",
-"Bag I contains 3 red and 2 black balls, and Bag II contains 2 red and 4 black balls. A bag is selected at random and a ball is drawn from it. Find the probability that the ball is red.",
-"In the situation above, the ball drawn is found to be red. Find the probability that it was drawn from Bag I.",
-"State Bayes’ theorem and explain the meaning of each term appearing in it.",
-"In Bayes’ theorem, identify the quantity in the denominator and explain how it is obtained.",
-"One person in every hundred suffers from a certain disease. A test detects the disease correctly in 99% of those who have it and returns a correct negative for 99% of those who do not. A person tests positive. Find the probability that the person has the disease.",
-"Account for the discrepancy between the result obtained above and the commonly expected value of 99%.",
-"Machine A produces 60% of the items in a factory, of which 2% are defective. Machine B produces the remaining 40%, of which 5% are defective. An item chosen at random is found to be defective. Find the probability that it was produced by Machine A.",
-"If the incidence of the disease in the earlier question were one in ten instead of one in a hundred, state with reasons whether the required probability would increase or decrease."]],
-["V","Random variables",[
-"Define a random variable.",
-"Two fair coins are tossed. If X denotes the number of heads obtained, write down the probability distribution of X.",
-"Hence determine the expected value E(X).",
-"Find the expected value of the number obtained on a single throw of a fair die, and comment on whether the mean must be a possible value of the variable.",
-"State the two conditions that the probabilities in any probability distribution must satisfy.",
-"In a game, a player wins ₹10 with probability 1/5 and loses ₹2 with probability 4/5. Find the expected gain of the player."]],
-["VI","Binomial distribution",[
-"State the conditions under which a random experiment may be modelled by a binomial distribution.",
-"A fair coin is tossed four times. Find the probability of obtaining exactly two heads.",
-"A fair die is thrown three times. Find the probability of obtaining exactly one six.",
-"Explain why successive draws of cards without replacement do not constitute Bernoulli trials."]]
+"State the theorem of total probability. What conditions must the events E₁, E₂, …, Eₙ satisfy?",
+"Bag I contains 3 red and 2 blue balls, while Bag II contains 2 red and 4 blue balls. A bag is selected at random and one ball is drawn. Find the probability that the ball is red.",
+"In the previous question, the ball drawn is red. Find the probability that it came from Bag I.",
+"A factory has two machines. Machine A produces 60% of the items and 2% of its items are defective. Machine B produces 40% of the items and 5% are defective. Find the probability that a randomly selected item is defective.",
+"Using the information about the two machines, find the probability that a defective item was produced by Machine B.",
+"A company buys bulbs from two suppliers. Supplier A provides 70% of the bulbs, of which 3% are defective. Supplier B provides the rest, of which 5% are defective. A bulb chosen at random is found to be defective. Find the probability that it came from Supplier A.",
+"One person in every 100 has a certain disease. A test is positive for 90% of people who have the disease and negative for 95% of people who do not. Find the probability that a person has the disease, given a positive result.",
+"Why does a positive test result not necessarily mean that a person has a 90% chance of having the disease? Explain with reference to the previous question.",
+"A box is selected at random from two boxes. Box I contains 3 white and 2 black balls; Box II contains 1 white and 4 black balls. A white ball is drawn. Find the probability that Box I was selected.",
+"A student solves a Bayes’ theorem question by dividing the probability of a cause by the probability of the observed result. Explain what is missing from this approach."]],
+["V","Random variables and probability distributions",[
+"Define a random variable. Give one example of a random variable associated with tossing two coins.",
+"Two fair coins are tossed. Let X denote the number of heads obtained. Write the probability distribution of X.",
+"For the distribution obtained when two fair coins are tossed, calculate E(X).",
+"A random variable X takes the values 0, 1 and 2 with probabilities k, 2k and 3k respectively. Find k and write the complete probability distribution.",
+"For the distribution in the previous question, find P(X ≥ 1) and E(X).",
+"A random variable X has the following distribution: P(X=0)=0.2, P(X=1)=0.5 and P(X=2)=0.3. Find its mean.",
+"State the conditions that the probabilities in a discrete probability distribution must satisfy."]],
+["VI","Variance and binomial distribution",[
+"Write the formula for the variance of a discrete random variable in terms of E(X) and E(X²).",
+"A random variable X takes values 1 and 2 with probabilities 0.4 and 0.6 respectively. Find E(X) and Var(X).",
+"State the conditions under which a sequence of trials is called a sequence of Bernoulli trials.",
+"A fair coin is tossed 4 times. Find the probability of getting exactly 2 heads using the binomial distribution.",
+"A die is thrown 3 times. Find the probability of obtaining exactly one six.",
+"A player scores a goal with probability 1/3 on each independent attempt. If the player takes 2 attempts, find the probability of scoring at least one goal.",
+"Explain why drawing two cards successively without replacement does not generally form a sequence of Bernoulli trials."]]
 ];
 const SYM=["P(",")","|","∩","∪","′","∅","½","⅓","¼","⅙","×","÷","=","≠","≤","≥","−","Σ","√","²","³","ₙ","C"];
 const KEY="viva-answers-v1";
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 const root=document.getElementById("qs");let n=0,last=null;
-const grow=t=>{t.style.height="auto";t.style.height=t.scrollHeight+2+"px"};
 S.forEach(([num,title,list])=>{
  const h=document.createElement("h2");h.innerHTML=`<span>Part ${num}</span>`;h.appendChild(document.createTextNode(title));root.appendChild(h);
  list.forEach(q=>{
@@ -147,6 +146,7 @@ S.forEach(([num,title,list])=>{
   root.appendChild(d);
  });
 });
+function grow(t){t.style.height="auto";t.style.height=t.scrollHeight+2+"px"}
 const sym=document.getElementById("sym");
 SYM.forEach(s=>{const b=document.createElement("button");b.textContent=s;b.type="button";
  b.addEventListener("mousedown",e=>e.preventDefault());
@@ -174,13 +174,8 @@ function sheet(){
  S.forEach(([num,title,list])=>{h+=`<h2>Part ${num}: ${esc(title)}</h2>`;list.forEach(q=>{i++;const a=(document.getElementById("q"+i).value||"").trim();h+=`<div class="q"><div class="n">${i}.</div><p>${esc(q)}</p><div class="a">${a?esc(a):"<i>No answer given</i>"}</div></div>`})});
  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Probability Viva: ${esc(nm.value)}</title><style>body{font:12pt/1.55 Helvetica,Arial,sans-serif;max-width:720px;margin:30px auto;padding:0 20px;color:#000}h1{font-weight:800;letter-spacing:-.02em}h2{font-weight:700;border-top:1px solid #999;padding-top:14px;margin-top:34px;font-size:15pt}.q{break-inside:avoid;margin:14px 0}.n{font-size:11px;font-weight:700;color:#666}.q p{margin:2px 0 6px;font-weight:600}.a{white-space:pre-wrap;border-bottom:1px solid #999;padding:4px 0 8px;min-height:30px}@media print{body{margin:0;max-width:none}}</style></head><body><h1>Probability Viva · Class XII</h1><p>Name: ${esc(nm.value)||"________"} &nbsp; Date: ${esc(dt.value)||"________"}</p>${h}<script>window.onload=function(){setTimeout(function(){window.print()},400)}<\/script></body></html>`;
 }
-async function dl(){
- let d=null;try{d=await window.claude.use("downloads")}catch(e){}
- if(!d){tryPrint();return}
- try{await d.save({filename:"probability-viva-answers.html",data:sheet()})}catch(e){}
-}
 function tryPrint(){all();try{window.print()}catch(e){}}
-document.getElementById("print").onclick=dl;
+document.getElementById("print").onclick=tryPrint;
 document.getElementById("print2").onclick=tryPrint;
 all();count();
 </script>
